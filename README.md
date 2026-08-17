@@ -1,5 +1,11 @@
-## Hi there 👋
+## Olá, eu sou o Bruno!! Seja bem vindo👋
 
+🌱 Sou estudante de Sistemas de Informação, e (por enquanto) sou iniciante em programação na linguagem Python e busco além de me aprimorar nessa linguagem, aprender outras linguagens.
+ 
+🔭 Atualmente estou atuando como 3º sargento do Exército Brasileiro desde março de 2023.
+
+📫 Para me contatar use o e-mail: 
+ - bfurquimp@gmail.com 
 <!--
 **brfurquimp46/brfurquimp46** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
